@@ -12,7 +12,7 @@ author: Squishy6094
 cn: Shangshanruo, xiao-Link, toadXtech64, SLG5, 不正常的 Noise
 version: v1.16.3 (汉化 CN-rc3)
 status: 持续更新
-keywords: [ "依赖包" ]
+keywords: [ "依赖" ]
 link:
   url: https://github.com/Squishy6094/character-select-coop
   alt: Github (原版)

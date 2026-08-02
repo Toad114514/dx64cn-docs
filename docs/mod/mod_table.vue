@@ -106,6 +106,13 @@ const { frontmatter } = useData()
   width: 280px;
   margin: 0 0 16px 20px;
   padding: 8px;
+  
+  position: relative;
+  z-index: 10;
+  
+  /* 🌟 核心修复 2：强制开启鼠标交互与文字选择 */
+  pointer-events: auto;
+  user-select: text;
 }
 
 /* 📱 移动端自适应：取消浮动，宽度 100% */

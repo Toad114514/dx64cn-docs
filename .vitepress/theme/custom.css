@@ -28,3 +28,19 @@
   transform: translateY(-4px) !important;
   box-shadow: 0 12px 24px -10px rgba(59, 130, 246, 0.8) !important;
 }
+
+.vp-doc h2, 
+.vp-doc h3 {
+  display: flow-root; /* 触发 BFC，自动适应剩余宽度，不与 float 重叠 */
+}
+
+/* 🌟 修复 2：让 ::: tip / ::: warning / ::: danger 提示框不侵占右侧 Infobox 空间 */
+.vp-doc .custom-block {
+  display: flow-root; /* 提示框遇到右侧卡片时自动变成独立矩形缩进，不再整块盖在卡片下面 */
+  z-index: 1;         /* 保持在 Infobox (z-index: 10) 下方 */
+}
+
+/* 🌟 修复 3：代码块也同样开启自适应，防止代码框与右侧卡片撞车 */
+.vp-doc div[class*="language-"] {
+  display: flow-root;
+}

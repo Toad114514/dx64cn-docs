@@ -4,7 +4,7 @@ title: Character Select Namefix
 name: Character Select Namefix
 alias: 角色选择名字修复
 category: 角色
-keywords: [ "依赖包" ]
+keywords: [ "依赖" ]
 author: Squishy6094, toadXtech64
 cn: Shangshanruo, xiao-Link, toadXtech64
 version: v1.15.1 Namefix-2.3
