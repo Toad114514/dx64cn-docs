@@ -4,7 +4,7 @@ title: 三大傻模组
 name: Triple Baka Pack
 description: 包含初音、铁头和音留的术力口角色包
 category: 角色
-keywords: [ "角色模组" ]
+keywords: [ "角色包" ]
 author: "Violet, Chalz, Wibblus, ManIsCat2, Baconator2558, SwagSkeleton, Mayo"
 cn: "toadXtech64, 不正常的Noise, Red_Mario"
 status: 持续更新
