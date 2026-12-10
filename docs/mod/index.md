@@ -11,4 +11,4 @@ import ModIndex from './modSearch.vue'
 
 <ModIndex />
 
-关于未填上的坑...：[soon.txt](soon.txt)
+关于未填上的坑...：[soon.txt](soon.md)

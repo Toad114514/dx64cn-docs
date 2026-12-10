@@ -1,5 +1,5 @@
 # sm64excoop
-!!! warning "警告"
+::: warning
     本页面的所有内容是针对于 sm64coopdx 的前身 sm64excoop 所用，部分内容可能不适用于现在版本的 sm64coopdx，只做历史参考文献使用。
  
 <table>
