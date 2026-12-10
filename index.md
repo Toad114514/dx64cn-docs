@@ -6,8 +6,10 @@ hero:
   text: "你的 Coopdx 帮手"
   tagline: "非官方中文 sm64coopdx 文档"
   image:
-    src: logo.png
-    alt: "logo.aaa"
+    # 必须以 / 开头：VitePress 的 withBase() 只会给以 / 开头的路径拼接 base，
+    # 写相对路径 "logo.png" 在 readthedocs 上会 404
+    src: /logo.png
+    alt: "dx64cn-Docs logo"
   actions:
     - theme: brand
       text: 新手入门
