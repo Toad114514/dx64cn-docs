@@ -1,8 +1,13 @@
 <script setup>
-import { useData, withBase } from 'vitepress'
+import { computed } from 'vue'
+import { useData } from 'vitepress'
+import { resolveModImage } from './modImages.js'
 
 // VitePress 核心 API：获取当前页面的元数据
-const { frontmatter } = useData()
+const { frontmatter, page } = useData()
+
+// 标题图交给 Vite 解析，构建后才不会 404；图片缺失时返回空字符串
+const modImage = computed(() => resolveModImage(page.value.url, frontmatter.value.image?.imgsrc))
 </script>
 
 <template>
@@ -10,13 +15,13 @@ const { frontmatter } = useData()
     <h1 v-if="frontmatter.modpage && frontmatter.title">{{ frontmatter.title }}</h1>
     <table class="mod-info-table">
       <tbody>
-        <tr v-if="frontmatter.image">
+        <tr v-if="modImage">
           <td colspan="2">
-           <center>
-            <img :src="withBase(frontmatter.image.imgsrc)"/>
+           <div class="mod-image-wrap">
+            <img :src="modImage"/>
             <br v-if="frontmatter.image.imgalt"/>
             <i v-if="frontmatter.image.imgalt" class="image_alt">{{ frontmatter.image.imgalt }}</i>
-           </center>
+           </div>
           </td>
         </tr>
         <tr v-if="frontmatter.name">
@@ -91,6 +96,10 @@ const { frontmatter } = useData()
 <style scoped>
 .mod-info-box {
   margin: 16px 0 28px 0;
+}
+
+.mod-image-wrap {
+  text-align: center;
 }
 
 .mod-info-table {

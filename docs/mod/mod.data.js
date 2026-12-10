@@ -12,9 +12,9 @@ export default createContentLoader('*/mod/**/*.md', {
           ? rawTags.map(t => String(t).trim())
           : String(rawTags).split(/[,，|]/).map(t => t.trim()).filter(Boolean)
         
-        const imgsrc = !!page.frontmatter.image
-          ? page.frontmatter.image.imgsrc
-          : ""
+        // 这里保留 frontmatter 里写的原始文件名，真正解析成 URL 交给组件里的 resolveModImage
+        // （data loader 打包成 cjs，用不了 import.meta.glob）
+        const imgsrc = page.frontmatter.image?.imgsrc || ""
         
         return {
           name: page.frontmatter.title || '未命名 Mod',

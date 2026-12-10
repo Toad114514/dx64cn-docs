@@ -1,5 +1,10 @@
 /* custom.css */
 
+/* 0. 正文居中容器（替代 <center>，VitePress 里 <center> 会被当成未知组件在 SSR 中丢掉） */
+.dx64cn-center {
+  text-align: center;
+}
+
 /* 1. 强行覆写主标题渐变色（蓝紫粉炫彩过渡） */
 .VPHero .name {
   background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #ff4334 100%) !important;

@@ -1,7 +1,7 @@
-<center>
-<img class="dx64cn-logo" width="300" src="/logo.png"/>
+<div class="dx64cn-center">
+<img class="dx64cn-logo" width="300" :src="$withBase('/logo.png')"/>
 <h1><i>你的 Coopdx 帮手</i></h1>
-</center>
+</div>
 <br/>
 
 由 toad114514 主要维护的 sm64coopdx 非官方中文文档，帮助/快速查询并解决您的 sm64coopdx 问题。  

@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import { data as mods } from '/docs/mod/mod.data.js'
+import { resolveModImage } from '/docs/mod/modImages.js'
 
 // 1. 创建两个“会变”的变量，用来记录用户的输入和选择
 const searchQuery = ref('')
@@ -19,6 +20,12 @@ const filteredMods = computed(() => {
     return matchesCategory && matchesSearch
   })
 })
+
+// 卡片背景图：把 frontmatter 里的文件名解析成构建后真实可访问的 URL
+function cardStyle(mod) {
+  const img = resolveModImage(mod.link_raw, mod.imgsrc)
+  return img ? { '--bg-img': `url('${img}')` } : {}
+}
 
 </script>
 
@@ -48,7 +55,7 @@ const filteredMods = computed(() => {
         :key="mod.link" 
         :href="mod.link"
         class="mod-card"
-        :style="mod.imgsrc ? { '--bg-img': `url('${mod.imgsrc}')` } : {}"
+        :style="cardStyle(mod)"
       >
         
         <div class="card-content">
